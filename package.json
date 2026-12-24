@@ -1,0 +1,22 @@
+{
+  "name": "keyring-example-nextjs",
+  "private": true,
+  "engines": {
+    "node": "24"
+  },
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p ${PORT:-3000}"
+  },
+  "dependencies": {
+    "next": "16.5.1",
+    "next-auth": "4.24.15",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.5",
+    "@types/react": "19.2.0",
+    "typescript": "6.0.3"
+  }
+}
